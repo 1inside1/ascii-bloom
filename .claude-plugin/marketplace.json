@@ -1,0 +1,14 @@
+{
+  "name": "ascii-bloom",
+  "owner": { "name": "1inside1", "url": "https://github.com/1inside1/ascii-bloom" },
+  "description": "A live ASCII wallpaper for Claude Code",
+  "plugins": [
+    {
+      "name": "ascii-bloom",
+      "source": "./",
+      "description": "A turning ASCII lotus, petals blowing right, and a pixel mascot that follows what Claude is doing",
+      "category": "appearance",
+      "tags": ["theme", "wallpaper", "ascii"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ascii-bloom",
+  "version": "0.1.0",
+  "description": "A turning ASCII lotus under an old browser logo, petals blowing right, and a pixel mascot that rests, thinks, works, naps and cheers",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "ascii",
+    "wallpaper",
+    "claude-code"
+  ],
+  "homepage": "https://github.com/1inside1/ascii-bloom",
+  "repository": "https://github.com/1inside1/ascii-bloom"
+}
